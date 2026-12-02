@@ -16,13 +16,16 @@ public:
         for(int i=0; i<s.length(); i++){
             int current = mp[s[i]];
 
-            if(i+1 <=s.length() ){
+            if(i+1 <s.length() ){
                 int next = mp[s[i + 1]];
                 if(current<next){
                     ans -=current;
                 }else{
                     ans +=current;
                 }
+            }
+            else{
+                ans+=current;
             }
         }
         return ans;
